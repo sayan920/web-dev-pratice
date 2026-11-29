@@ -3,9 +3,32 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Notes</title>
+    <title>portfolio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Krish Siwach</h1>
+    <nav>
+        <ul>
+            <a href="#home.html">Home</a> |
+            <a href="#projects.html">Projects</a> |
+            <a href="#form.html">registration</a> |
+            <a href="#about.html">About</a> |
+            <a href="#contact.html">Contact</a>
+        </ul>
+    </nav>
+    <main >
+        <h1>Welcome to My Notes</h1>
+        <p>This is a simple notes page where you can jot down your thoughts and ideas.</p>
+        <form action="#" method="post">
+            <label for="note">Enter your note:</label><br>
+            <textarea id="note" name="note" rows="4" cols="50"></textarea><br>
+            <input type="submit" value="Save Note">
+        </form>
+        <h2>Saved Notes</h2>
+        <ul id="notes-list">
+            <!-- Notes will be displayed here -->
+        </ul>
+
+    </main>
 </body>
 </html>
